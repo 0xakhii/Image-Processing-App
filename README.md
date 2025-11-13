@@ -2,6 +2,12 @@
 
 A small Python app that loads MNIST images, applies resize/rotate/edge-detect, and saves an image.
 
+## Clone the Repo
+
+```bash
+git clone git@github.com:0xakhii/Image-Processing-App.git image_processing
+```
+
 ## Quick start with Docker
 
 1) Build the image
@@ -21,7 +27,7 @@ docker run --rm pyapp --help
 Mount the current folder using docker volume so the output file is saved on the host.
 
 ```bash
-docker run --rm -v "$PWD:/image_processing" pyapp process \
+docker run --rm -v "$PWD:/image_processing" pyapp \
   --rows 3 --cols 3 \
   --size 64 --angle 30 \
   --output output.png
@@ -30,7 +36,7 @@ docker run --rm -v "$PWD:/image_processing" pyapp process \
 example (No image processing):
 
 ```bash
-docker run --rm -v "$PWD:/image_processing" pyapp process \
+docker run --rm -v "$PWD:/image_processing" pyapp \
   --limit 1 --rows 1 --cols 1 \
   --size 28 --angle 0 \
   --output output.png
