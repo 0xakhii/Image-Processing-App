@@ -20,7 +20,7 @@ def process_images(
     output: str = "output.png",
 ):
     ds = load_dataset(dataset)
-    images = (ds[split].select(range(limit))["image"])
+    images = (ds[split].shuffle(seed=42).select(range(limit))["image"])
     fig, axes = plt.subplots(rows, cols, figsize=(2*cols, 2*rows))
     for ax, img in zip(axes.flat, images):
         arr = np.array(img).astype(np.float32) / 255.0
