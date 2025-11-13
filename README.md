@@ -5,7 +5,7 @@ A small Python app that loads MNIST images, applies resize/rotate/edge-detect, a
 ## Clone the Repo
 
 ```bash
-git clone git@github.com:0xakhii/Image-Processing-App.git image_processing
+git clone git@github.com:0xakhii/Image-Processing-App.git image_processing && cd image_processing
 ```
 
 ## Quick start with Docker
